@@ -11,4 +11,4 @@ This is done to separate internal representations of information from the ways i
 
 [[https://cdn-images-1.medium.com/max/1600/1*OP0CS6O5Sb66jpc-H-IuRQ.png]]
 
-Click [[https://towardsdatascience.com/10-common-software-architectural-patterns-in-a-nutshell-a0b47a1e9013][here]] for more info on software 
+Click [[https://towardsdatascience.com/10-common-software-architectural-patterns-in-a-nutshell-a0b47a1e9013][here]] for more info on software Architecture Patterns
