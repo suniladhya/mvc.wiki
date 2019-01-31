@@ -2,6 +2,7 @@ Welcome to the mvc wiki!
 # MVC Architectural Pattern:
 
 Topic Covered: MVC Architectural Pattern
+
 Any interactive application can be divided in to 3 parts as,
 
 model — contains the core functionality and data
