@@ -1,0 +1,14 @@
+Welcome to the mvc wiki!
+# MVC Architectural Pattern:
+
+Any interactive application can be divided in to 3 parts as,
+
+model — contains the core functionality and data
+view — displays the information to the user (more than one view may be defined)
+controller — handles the input from the user
+
+This is done to separate internal representations of information from the ways information is presented to, and accepted from, the user. It decouples components and allows efficient code reuse.
+
+[[https://cdn-images-1.medium.com/max/1600/1*OP0CS6O5Sb66jpc-H-IuRQ.png]]
+
+Click [[https://towardsdatascience.com/10-common-software-architectural-patterns-in-a-nutshell-a0b47a1e9013][here]] for more info on software 
